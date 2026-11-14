@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "issue_date": "2026-11-13",
+  "subject": "5-Bullet Friday — Wild Declassified Files, Using A I Without Losing Your Mind, and More",
+  "sources": [
+    "gmail"
+  ],
+  "status": "email",
+  "extraction_status": "extracted",
+  "special_edition": false,
+  "bullets": [
+    {
+      "position": 1,
+      "section": "What I’m listening to for writing and working",
+      "category": "podcast",
+      "title": "14 June",
+      "creator": "Organic Mood",
+      "note": "([Spotify](https://open.spotify.com/track/2PwtvMbRI7z7NryeGcA5EZ), [Apple Music](https://music.apple.com/us/album/14-june-single/1847870092)). The artist’s description: “Moments of peace carried by the wind of June.” Try it on repeat for your next deep-work block.",
+      "original_url": "https://open.spotify.com/track/2PwtvMbRI7z7NryeGcA5EZ",
+      "links": [
+        {
+          "type": "original",
+          "url": "https://open.spotify.com/track/2PwtvMbRI7z7NryeGcA5EZ"
+        },
+        {
+          "type": "other",
+          "url": "https://open.spotify.com/artist/62ucDYhjm8ea5wAm4dcVzU"
+        },
+        {
+          "type": "other",
+          "url": "https://open.spotify.com/track/2PwtvMbRI7z7NryeGcA5EZ"
+        },
+        {
+          "type": "other",
+          "url": "https://music.apple.com/us/album/14-june-single/1847870092"
+        }
+      ]
+    },
+    {
+      "position": 2,
+      "section": "Website I’m exploring",
+      "category": "other",
+      "title": "Archived Futures",
+      "creator": "Ryan McEntush",
+      "note": ". This site collects 281 strange-but-true U.S. government plans and studies, many of them declassified, dating from 1857 to 2024. Take [The Bat Bomb](https://archivedfutures.com/files/bat-bomb/): a Pennsylvania dentist’s World War II idea to fit bats with tiny timed firebombs and release them over Japanese cities, where they would roost in buildings before igniting. In a 1943 test, “bats that escaped set fire to buildings at Carlsbad Auxiliary Army Airfield in New Mexico.” Also: [Acoustic Kitty](https://archivedfutures.com/files/acoustic-kitty/) (the CIA’s attempt to wire cats for eavesdropping), [A Study of Lunar Research Flights](https://archivedfutures.com/files/lunar-research-flights/) (a study for the Air Force on nuking the Moon, which features a young Carl Sagan), [The American Hippo Bill](https://archivedfutures.com/files/hippo-bill/) (a bill to import hippos to eat the weeds clogging Louisiana’s waterways), and [Counter-Zombie Dominance](https://archivedfutures.com/files/counter-zombie/) (a U.S. Strategic Command training plan for a zombie outbreak, chicken zombies included).",
+      "original_url": "https://archivedfutures.com/",
+      "links": [
+        {
+          "type": "original",
+          "url": "https://archivedfutures.com/"
+        },
+        {
+          "type": "other",
+          "url": "https://x.com/rmcentush"
+        },
+        {
+          "type": "other",
+          "url": "https://archivedfutures.com/files/bat-bomb/"
+        },
+        {
+          "type": "other",
+          "url": "https://archivedfutures.com/files/acoustic-kitty/"
+        },
+        {
+          "type": "other",
+          "url": "https://archivedfutures.com/files/lunar-research-flights/"
+        },
+        {
+          "type": "other",
+          "url": "https://archivedfutures.com/files/hippo-bill/"
+        },
+        {
+          "type": "other",
+          "url": "https://archivedfutures.com/files/counter-zombie/"
+        }
+      ]
+    },
+    {
+      "position": 3,
+      "section": "Video profile I’m watching",
+      "category": "video",
+      "title": "A Full Day with New York City Ballet’s Sugar Plum Fairy",
+      "creator": null,
+      "note": "from [Condé Nast Traveler](https://www.youtube.com/channel/UC3TIRH4PPSDde66Hg5wGh-w). This short video follows New York City Ballet principal dancer [Indiana Woodward](https://www.nycballet.com/discover/meet-our-dancers/principal-dancers/indiana-woodward) from wake-up to post-show routine on a day she performs in George Balanchine’s _The Nutcracker_.",
+      "original_url": "https://www.youtube.com/watch?v=fa-I7iUErK0",
+      "links": [
+        {
+          "type": "original",
+          "url": "https://www.youtube.com/watch?v=fa-I7iUErK0"
+        },
+        {
+          "type": "other",
+          "url": "https://www.youtube.com/channel/UC3TIRH4PPSDde66Hg5wGh-w"
+        },
+        {
+          "type": "other",
+          "url": "https://www.nycballet.com/discover/meet-our-dancers/principal-dancers/indiana-woodward"
+        }
+      ]
+    },
+    {
+      "position": 4,
+      "section": "What I’m reading",
+      "category": "article",
+      "title": "How I’m Using AI Without Losing My Mind",
+      "creator": "Paul Millerd",
+      "note": ". Paul, author of [_The Pathless Path_](https://www.amazon.com/dp/B09QF6Q421/?tag=offsitoftimfe-20), skips the predictions and reports what he’s actually doing with AI. If Paul’s name rings a bell, I previously featured his essay “[The Great Contemplation](https://every.to/p/the-great-contemplation),” which reflects on the impact of [_The 4-Hour Workweek_](http://tim.blog/books).  \n​  \nHere is [a short video](https://www.youtube.com/watch?v=UdeexrHJ0J4) of the book layout editor that Paul built for himself, which piqued my interest from the above article.",
+      "original_url": "https://newsletter.pathlesspath.com/p/how-im-using-ai-without-losing-my",
+      "links": [
+        {
+          "type": "original",
+          "url": "https://newsletter.pathlesspath.com/p/how-im-using-ai-without-losing-my"
+        },
+        {
+          "type": "other",
+          "url": "https://pmillerd.com/"
+        },
+        {
+          "type": "other",
+          "url": "https://www.amazon.com/dp/B09QF6Q421/?tag=offsitoftimfe-20"
+        },
+        {
+          "type": "other",
+          "url": "https://every.to/p/the-great-contemplation"
+        },
+        {
+          "type": "other",
+          "url": "http://tim.blog/books"
+        },
+        {
+          "type": "other",
+          "url": "https://www.youtube.com/watch?v=UdeexrHJ0J4"
+        }
+      ]
+    },
+    {
+      "position": 5,
+      "section": "Quote I’m pondering",
+      "category": "quote",
+      "title": "“As long as there is one upright man, as long as there is one compassionate woman, the contagion may spread and the scene is not desolate. Hope is the thing that is left to us, in a bad time.” — E.B. White, Letter to Mr. Nadeau, 1973",
+      "creator": "E.B. White, Letter to Mr. Nadeau, 1973",
+      "note": null,
+      "original_url": "https://en.wikipedia.org/wiki/E._B._White",
+      "links": [
+        {
+          "type": "original",
+          "url": "https://en.wikipedia.org/wiki/E._B._White"
+        },
+        {
+          "type": "other",
+          "url": "https://tim.blog/2026/11/12/qa-with-tim-how-to-get-unstuck/"
+        }
+      ]
+    }
+  ]
+}
